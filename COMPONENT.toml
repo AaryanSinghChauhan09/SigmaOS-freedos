@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-freedos"
+version = "0.1.0"
+category = "dos"
+description = "FreeDOS compatibility environment for SigmaOS"
