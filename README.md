@@ -4,18 +4,8 @@
 
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
-## Usage
-```bash
-sigmaos-freedos --help
-```
+## Commands
 
-## License
-GPL-3.0-or-later
+`sigmaos-freedos` — FreeDOS environment launcher.
 
-## See Also
-
-Related SigmaOS **dos** repositories:
-
-- [SigmaOS-basic](../SigmaOS-basic/README.md) — BASIC interpreter and legacy program runner for SigmaOS
-- [SigmaOS-ms-dos](../SigmaOS-ms-dos/README.md) — MS-DOS legacy runtime compatibility layer for SigmaOS
-- [SigmaOS-reactos](../SigmaOS-reactos/README.md) — ReactOS compatibility runtime for SigmaOS
+- `list/launch/status`
