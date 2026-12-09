@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 3 source file(s), ~904 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** Add FreeDOS domain model: CONFIG.SYS/AUTOEXEC.BAT + FAT boot sector (2026-12-09)
-- **Working tree:** clean
+- **Last commit:** docs: refresh AI-AGENT-STATUS.md (2026-12-09)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
