@@ -1,5 +1,9 @@
 #![forbid(unsafe_code)]
 //! FreeDOS compatibility environment for SigmaOS
+
+/// FreeDOS domain model: CONFIG.SYS/AUTOEXEC.BAT parsing, FAT boot sectors.
+pub mod dos;
+
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
