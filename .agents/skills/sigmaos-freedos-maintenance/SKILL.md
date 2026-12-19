@@ -1,6 +1,6 @@
 ---
 name: sigmaos-freedos-maintenance
-description: Maintain SigmaOS-freedos (system): FreeDOS compatibility environment for SigmaOS
+description: "Maintain SigmaOS-freedos (system): FreeDOS compatibility environment for SigmaOS"
 ---
 
 # SigmaOS-freedos Maintenance & Parity Skill
